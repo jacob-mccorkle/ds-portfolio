@@ -63,27 +63,27 @@ int main()
     // Test 4: DFS
     // --------------------------------
 
-    /*
+    
     cout << "\nTest 4: Depth-First Search" << endl;
 
     vector<int> dfsResult = graph.dfs(0);
 
     cout << "DFS starting at vertex 0: ";
     printVector(dfsResult);
-    */
+   
 
     // --------------------------------
     // Test 5: Dijkstra
     // --------------------------------
 
-    /*
+    
     cout << "\nTest 5: Dijkstra's Algorithm" << endl;
 
     vector<int> distances = graph.dijkstra(0);
 
     cout << "Shortest distances from vertex 0: ";
     printVector(distances);
-    */
+    
 
     // --------------------------------
     // Test 6: isConnected
