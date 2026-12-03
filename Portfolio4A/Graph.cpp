@@ -150,8 +150,102 @@ vector<int> Graph::dijkstra(int start)
     }
 
     return distance;
-}       
-    
+}
+
+bool Graph::isConnected()
+{
+    // Check if the graph is empty
+    if (adjList.empty())
+    {
+        return false;
+    }
+
+    // Run BFS starting at vertex 0
+    vector<int> result = bfs(0);
+
+    // Check if BFS reached every vertex
+    if (result.size() == adjList.size())
+    {
+        return true;
+    }
+
+    return false;
+}
+
+void Graph::mergeSort(vector<int>& arr)
+{
+    // Base case
+    if (arr.size() <= 1)
+    {
+        return;
+    }
+
+    // Find the middle
+    int middle = arr.size() / 2;
+
+    // Create the two halves
+    vector<int> left;
+    vector<int> right;
+
+    // Divide the original vector
+    for (int i = 0; i < static_cast<int>(arr.size()); i++)
+    {
+        if (i < middle)
+        {
+            left.push_back(arr[i]);
+        }
+        else
+        {
+            right.push_back(arr[i]);
+        }
+    }
+
+    // Recursively sort both halves
+    mergeSort(left);
+    mergeSort(right);
+
+    // Initialize indexes
+    int l = 0;
+    int r = 0;
+    int m = 0;
+
+    // Merge the two sorted halves
+    while (l < static_cast<int>(left.size()) &&
+           r < static_cast<int>(right.size()))
+    {
+        if (left[l] < right[r])
+        {
+            arr[m] = left[l];
+            l++;
+        }
+        else
+        {
+            arr[m] = right[r];
+            r++;
+        }
+
+        m++;
+    }
+
+    // Copy remaining elements from left
+    while (l < static_cast<int>(left.size()))
+    {
+        arr[m] = left[l];
+        l++;
+        m++;
+    }
+
+    // Copy remaining elements from right
+    while (r < static_cast<int>(right.size()))
+    {
+        arr[m] = right[r];
+        r++;
+        m++;
+    }
+}
+
+      
+  
 
 
 

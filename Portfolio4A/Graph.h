@@ -38,7 +38,7 @@ class Graph
 
   bool isConnected();
 
-  void mergeSort(std::vector<int>& arr);
+  void mergeSort(vector<int>& arr);
 };
 
 #endif

@@ -89,7 +89,7 @@ int main()
     // Test 6: isConnected
     // --------------------------------
 
-    /*
+    
     cout << "\nTest 6: Graph Connectivity" << endl;
 
     if (graph.isConnected())
@@ -100,13 +100,13 @@ int main()
     {
         cout << "Graph is NOT connected." << endl;
     }
-    */
+    
 
     // --------------------------------
     // Test 7: mergeSort
     // --------------------------------
 
-    /*
+    
     cout << "\nTest 7: Merge Sort" << endl;
 
     vector<int> numbers = {12, 4, 9, 1, 15, 3, 7, 2};
@@ -118,7 +118,7 @@ int main()
 
     cout << "After sorting: ";
     printVector(numbers);
-    */
+    
 
     // --------------------------------
     // Test 8: Invalid BFS starting vertex
