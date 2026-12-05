@@ -1,0 +1,28 @@
+
+10
+Library
+StudentCenter
+ScienceBuilding
+Gymnasium
+Administration
+ClassroomBuilding
+ResidenceHall
+DiningHall
+TechnologyCenter
+Auditorium
+15
+Library StudentCenter 4
+Library ScienceBuilding 6
+StudentCenter Gymnasium 3
+StudentCenter Administration 5
+ScienceBuilding ClassroomBuilding 2
+ScienceBuilding TechnologyCenter 7
+Gymnasium ResidenceHall 4
+Gymnasium DiningHall 6
+Administration ClassroomBuilding 3
+Administration Auditorium 8
+ClassroomBuilding ResidenceHall 5
+ClassroomBuilding TechnologyCenter 4
+ResidenceHall DiningHall 2
+DiningHall Auditorium 5
+TechnologyCenter Auditorium 3
